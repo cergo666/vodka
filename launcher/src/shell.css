@@ -1460,6 +1460,10 @@ select:disabled {
   white-space: nowrap;
 }
 
+:lang(ru) .callout-body {
+  flex-basis: 22rem;
+}
+
 :lang(ru) .underline-tabs {
   flex-wrap: wrap;
 }
