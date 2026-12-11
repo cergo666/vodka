@@ -1460,6 +1460,22 @@ select:disabled {
   white-space: nowrap;
 }
 
+:lang(ru) .underline-tabs {
+  flex-wrap: wrap;
+}
+
+:lang(ru) .underline-tab {
+  padding-inline: 8px;
+}
+
+:lang(ru) .underline-tab[aria-selected="true"]::after {
+  inset-inline: 8px;
+}
+
+:lang(ru) .quick-pair .select-wrap:has(#quick-resolution) {
+  width: 184px;
+}
+
 /* PC Setup */
 .setup-row .runtime-actions {
   flex-direction: column;
